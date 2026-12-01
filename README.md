@@ -1,6 +1,6 @@
 # Hi there, I'm Seyed Amir Yousef Mohammadi Mousavi 👋
 
-### 👨‍💻 Offensive Security Specialis
+### 👨‍💻 Red Team Operator
 
 
 I am a Specialis  motivated cybersecurity enthusiast with a deep passion for offensive security. My journey is focused on mastering the art of ethical hacking, network exploitation, and vulnerability assessment. I believe in "learning by doing," which is why I spend most of my time building home labs, solving CTF challenges, and writing custom scripts.
