@@ -3,7 +3,7 @@
 ### 👨‍💻 Red Team Operator
 
 
-I am a Specialis  motivated cybersecurity enthusiast with a deep passion for offensive security. My journey is focused on mastering the art of ethical hacking, network exploitation, and vulnerability assessment. I believe in "learning by doing," which is why I spend most of my time building home labs, solving CTF challenges, and writing custom scripts.
+I am a Red Team operator with a deep passion for the field of "Offensive Security." My professional path focuses on mastering the art of ethical hacking, network penetration, and vulnerability assessment. Believing in a "learning by doing" approach, I dedicate most of my time to setting up home labs, solving CTF challenges, and writing custom scripts.
 
 - 🔭 **Current Goal:** To build a solid, practical foundation in penetration testing (web and network) and prepare for advanced Active Directory attacks. I am actively working on mastering the concepts required for the OSCP certification.
 
