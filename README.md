@@ -13,7 +13,7 @@ I am a Red Team operator with a deep passion for the field of "Offensive Securit
 
 - 🏠 **Home Lab:** Building and documenting custom vulnerable environments using VirtualBox (Kali Linux, Windows Server, Metasploitable).
 
-- 🎯 **CTF Platforms:** Actively solving machines in the TryHackMe and PentesterLab.
+- 🎯 **CTF Platforms:** Actively solving machines in the TryHackMe.
 
 ---
 
@@ -37,7 +37,7 @@ I am a Red Team operator with a deep passion for the field of "Offensive Securit
 ---
 
 ### 📂 What's in my repositories
-* 📝 **Additional content:** Detailed reviews of CTF machines (TryHackMe and PentesterLab).
+* 📝 **Additional content:** Detailed reviews of CTF machines (TryHackMe)
 * 🐍 **Custom scripts:** Python and Bash tools developed for automation and vulnerability scanning.
 * 🧪 **Home lab documentation:** Step-by-step documentation of my local labs on Active Directory and network exploits.
 
